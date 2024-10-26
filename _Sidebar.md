@@ -1,1 +1,1 @@
-# this sucks
+# the common hp printer
